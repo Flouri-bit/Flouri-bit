@@ -1,16 +1,33 @@
-## Hi there 👋
 
-<!--
-**Flouri-bit/Flouri-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+<h1 align="center">😎 FFlouri</h1>
+<h3 align="center">HNU 大四 | 信息安全 | 寻找offering </h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧑‍🎓 关于我
+
+- 🎓 目前就读于 **HNU**
+- 🌆 希望在 **广东** 落地生活与工作
+- 🎯 正在努力获取理想的 **Offer**
+- 🎮 业余爱好：打游戏（劳逸结合）
+
+---
+
+## 🚀 当前状态
+
+- 📚 学习中：持续打磨技术基础  
+- 💼 规划中：实习 & 就业方向  
+- 🧠 目标：每天进步一点点  
+- 🕹 平衡：代码 & 游戏双修  
+
+---
+
+## 📫 联系方式
+
+- 🐙 GitHub：**Flouri-bit**
+- 📮 邮箱：2557869682@qq.com
+
+---
+
+<p align="center">⭐ 欢迎来到我的 GitHub 主页，希望这里记录我的成长轨迹。</p>
